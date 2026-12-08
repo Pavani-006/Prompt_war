@@ -1,0 +1,14 @@
+**/node_modules
+**/__pycache__
+**/.venv
+**/.pytest_cache
+frontend/dist
+backend/data
+backend/uploads
+.env
+.env.local
+backend/.env
+frontend/.env
+*-firebase-adminsdk-*.json
+service-account*.json
+.git
